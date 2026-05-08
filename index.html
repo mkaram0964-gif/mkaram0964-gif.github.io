@@ -1,0 +1,163 @@
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Personnel Interactif</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Bienvenue sur mon CV</div>
+    <ul>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#education">Formation</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="hero-left">
+        <p class="small-title">ÉTUDIANT EN INFORMATIQUE</p>
+        <h1>Karam Mohamed Monir</h1>
+        <p class="description">
+            Passionné par le développement web, la programmation et la création de projets interactifs.
+            J’aime apprendre, progresser et construire des expériences digitales propres et utiles.
+        </p>
+        <div class="buttons">
+            <a href="mailto:m.karam0964@uca.ac" class="gold-btn">Me contacter</a>
+            <a href="https://github.com/mkaram0964-gif" target="_blank" class="dark-btn">GitHub</a>
+            <a href="https://www.linkedin.com/in/mr-monir-15350a372/" target="_blank" class="dark-btn">LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <img src="images/profile.jpg" alt="Photo de profil">
+    </div>
+</header>
+
+<section class="stats">
+    <div class="stat-card">
+        <h2>2</h2>
+        <p>Projets réalisés</p>
+    </div>
+    <div class="stat-card">
+        <h2>7</h2>
+        <p>Compétences</p>
+    </div>
+    <div class="stat-card">
+        <h2>100%</h2>
+        <p>Motivation</p>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="section-title">
+        <span>01</span>
+        <h2>À propos</h2>
+    </div>
+    <p class="about-text">
+        Je suis étudiant en informatique, intéressé par la programmation, le développement web et les nouvelles technologies.
+        J’aime créer des projets pratiques, modernes et interactifs.
+        Mon objectif est de développer mes compétences, construire une carrière stable et rendre ma famille fière.
+        Je m’intéresse aussi au sport, à la discipline et à un mode de vie équilibré.
+        Pour moi, l’informatique est un domaine qui permet de transformer les idées en solutions concrètes.
+    </p>
+</section>
+
+<section class="section" id="skills">
+    <div class="section-title">
+        <span>02</span>
+        <h2>Compétences</h2>
+    </div>
+
+    <div class="skills-grid">
+        <div class="skill-box"><h3>HTML</h3><div class="bar"><div class="progress" data-width="92%"></div></div></div>
+        <div class="skill-box"><h3>CSS</h3><div class="bar"><div class="progress" data-width="88%"></div></div></div>
+        <div class="skill-box"><h3>JavaScript</h3><div class="bar"><div class="progress" data-width="80%"></div></div></div>
+        <div class="skill-box"><h3>C++</h3><div class="bar"><div class="progress" data-width="90%"></div></div></div>
+        <div class="skill-box"><h3>SQL</h3><div class="bar"><div class="progress" data-width="75%"></div></div></div>
+        <div class="skill-box"><h3>Communication</h3><div class="bar"><div class="progress" data-width="90%"></div></div></div>
+        <div class="skill-box"><h3>Travail en équipe</h3><div class="bar"><div class="progress" data-width="92%"></div></div></div>
+    </div>
+</section>
+
+<section class="section" id="education">
+    <div class="section-title">
+        <span>03</span>
+        <h2>Formation</h2>
+    </div>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <h3>2025 - 2026</h3>
+            <p>Étudiant en Informatique</p>
+        </div>
+        <div class="timeline-item">
+            <h3>2024</h3>
+            <p>Baccalauréat Sciences Physiques</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="projects">
+    <div class="section-title">
+        <span>04</span>
+        <h2>Projets</h2>
+    </div>
+
+    <div class="projects-grid">
+        <div class="project-card">
+            <p class="project-number">Projet 01</p>
+            <h3>Encierro</h3>
+            <p>
+                Encierro est un jeu développé en C++ avec la bibliothèque SFML.
+                Le joueur doit éviter les obstacles, survivre le plus longtemps possible
+                et réagir rapidement dans un environnement dynamique.
+            </p>
+            <p class="tech">Technologies : C++ • SFML</p>
+        </div>
+
+        <div class="project-card">
+            <p class="project-number">Projet 02</p>
+            <h3>Guide des Plats Marocains</h3>
+            <p>
+                Projet web destiné aux touristes qui souhaitent découvrir la cuisine marocaine.
+                Le site présente des plats marocains populaires et aide les visiteurs à savoir
+                par quoi commencer lorsqu’ils veulent goûter des spécialités marocaines.
+            </p>
+            <p class="tech">Technologies : HTML • CSS • JavaScript</p>
+        </div>
+    </div>
+
+    <div id="react-components-proof"></div>
+</section>
+
+<section class="section" id="contact">
+    <div class="section-title">
+        <span>05</span>
+        <h2>Contact</h2>
+    </div>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Nom">
+        <input type="email" id="email" placeholder="Email">
+        <textarea id="message" placeholder="Votre message"></textarea>
+        <button type="submit">Envoyer</button>
+        <p id="messageText"></p>
+    </form>
+</section>
+
+<script src="script.js"></script>
+<script type="text/babel" src="react.js"></script>
+
+</body>
+</html>
